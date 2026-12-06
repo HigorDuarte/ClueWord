@@ -6,7 +6,8 @@ O jogador recebe uma dica e tenta descobrir a palavra secreta, letra por letra, 
 
 ## 📸 Demonstração
 
-> _Adicione aqui um print ou GIF do jogo rodando_
+<img width="966" height="617" alt="image" src="https://github.com/user-attachments/assets/08a5c514-bcec-4220-b73e-ea1854aa2bbf" />
+
 
 ## 🚀 Tecnologias utilizadas
 
